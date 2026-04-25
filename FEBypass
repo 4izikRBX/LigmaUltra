@@ -1,10 +1,3 @@
---[[
- 4izik haxx GUI - SWILL EDITION V4
- Интерфейс: Project Ligma Style
- Сканер: Lalol Hub анимации
- Основано на: Project Ligma, Project 4izik, Lalol Hub
---]]
-
 -- ====== АЛФАВИТ И ЦИФРЫ ДЛЯ ШИФРОВКИ ======
 local Numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 0}
 local Alphabet = {'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z','A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z'}
@@ -700,10 +693,10 @@ task.spawn(function()
     end
 end)
 
-addConsoleLog("4izik haxx GUI V5 FINAL loaded", Color3.fromRGB(100, 255, 100))
+addConsoleLog("4izik haxx GUI loaded", Color3.fromRGB(100, 255, 100))
 addConsoleLog("FE Status: " .. tostring(Workspace.FilteringEnabled), Color3.fromRGB(200, 200, 200))
 addConsoleLog("Place ID: " .. PlaceId .. " | Job ID: " .. JobId:sub(1, 20) .. "...", Color3.fromRGB(200, 200, 200))
 
-print("4izik haxx GUI V5 FINAL loaded")
+print("4izik haxx GUI loaded")
 print("FE Status: " .. tostring(Workspace.FilteringEnabled))
 print("Backdoor: " .. (cachedBackdoor and cachedBackdoor:GetFullName() or "Scanning..."))
